@@ -76,3 +76,19 @@ LinkedIn: https://linkedin.com/in/moeinnouri/
 
 = 1.2.1 =
 * Payment details page now renders inside the active theme using get_header() and get_footer(), preserving the theme header, footer, global styles and layout.
+* 
+* ## License & Copyright
+
+Copyright © 2026 Moein Nouri.
+
+WP Card Transfer is licensed under the GNU General Public License v2.0 or later (GPL-2.0-or-later).
+
+You are free to use, modify, and redistribute this software under the terms of the GPL license.
+
+**Original Developer:** Moein Nouri
+
+**LinkedIn:** https://linkedin.com/in/moeinnouri/
+
+**GitHub:** https://github.com/moeinnourii/wp-card-transfer
+
+Please preserve the original copyright notices and license information when redistributing this software.
